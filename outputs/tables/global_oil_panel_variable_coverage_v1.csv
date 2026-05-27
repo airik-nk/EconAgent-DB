@@ -1,0 +1,10 @@
+variable,non_missing_count,coverage_pct
+oil_consumption,4465,44.5
+gdp,8678,86.4
+gdp_per_capita,8678,86.4
+gni_per_capita,4789,47.7
+population,9459,94.2
+urbanization,9459,94.2
+industry_share,7028,70.0
+container_port_traffic,2334,23.2
+real_oil_price,7142,71.1
