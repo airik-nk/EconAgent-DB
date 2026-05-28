@@ -9,3 +9,4 @@ data/processed/**/*.csv
 data/final/**/*.csv
 !data/final/global_oil_demand_panel.csv
 !data/final/global_oil_demand_panel_teaching_v1.csv
+!data/final/us_gasoline_demand_timeseries.csv

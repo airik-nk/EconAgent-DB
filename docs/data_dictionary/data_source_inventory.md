@@ -25,10 +25,8 @@ Assumptions used in this version:
 
 | Layer | Variable group | Source | Download type | Exact URL | Notes |
 |---|---|---|---|---|---|
-| Layer 2 | Gasoline price | EIA retail gasoline price page | Download page / API doc | `https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?f=W&n=PET&os=fuzzscanazstr&s=EMM_EPMR_PTE_NUS_DPG` | Weekly U.S. regular gasoline price history page; good for quick manual validation. |
-| Layer 2 | Gasoline price API documentation | EIA Open Data | API browser | `https://www.eia.gov/opendata/browser/petroleum/pri` | Exact API route selection still needs implementation review. |
-| Layer 2 | Gasoline consumption proxy: finished motor gasoline product supplied | EIA product supplied page | Download page / API doc | `https://www.eia.gov/dnav/pet/pet_cons_psup_a_epm0f_vpp_mbblpd_a.htm` | Annual page confirms series concept and units. |
-| Layer 2 | Petroleum consumption API documentation | EIA Open Data | API browser | `https://www.eia.gov/opendata/index.php/browser/petroleum/` | Needed for scripted U.S. gasoline consumption pulls. |
+| Layer 2 | Gasoline price | EIA monthly history page | HTML history page | `https://www.eia.gov/dnav/pet/hist/leafhandler.ashx?f=m&n=pet&s=emm_epmr_pte_nus_dpg` | U.S. regular all formulations retail gasoline prices, monthly. Used in Layer 2 v1. |
+| Layer 2 | Gasoline consumption proxy: finished motor gasoline product supplied | EIA monthly history page | HTML history page | `https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?f=M&n=PET&s=MGFUPUS2` | U.S. finished motor gasoline product supplied, thousand barrels per day. Used in Layer 2 v1. |
 | Layer 2 | CPI | FRED | CSV | `https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL` | Monthly CPI for real gasoline price conversion. |
 | Layer 2 | Real disposable income | FRED | CSV | `https://fred.stlouisfed.org/graph/fredgraph.csv?id=DSPIC96` | Monthly real disposable personal income. |
 | Layer 2 | Unemployment rate | FRED | CSV | `https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE` | Standard macro control. |

@@ -117,6 +117,22 @@ These files support:
 - first-pass price sensitivity discussion using benchmark oil prices
 - validation of coverage and teaching-sample design
 
+## Layer 2 status
+
+Current Layer 2 outputs available in this repository:
+
+- `data/final/us_gasoline_demand_timeseries.csv`
+- `docs/teaching_notes/us_gasoline_timeseries_validation_summary_v1.md`
+- `outputs/tables/us_gasoline_variable_coverage_v1.csv`
+- `outputs/tables/us_gasoline_period_coverage_v1.csv`
+
+These files support:
+
+- short-run gasoline demand teaching
+- real versus nominal gasoline price examples
+- macro-control examples using income, unemployment, and industrial production
+- validation of coverage and reduced-form teaching use
+
 ## First-pass workflow
 
 Suggested script order:
@@ -125,10 +141,11 @@ Suggested script order:
 2. `python src/clean_owid_energy.py`
 3. `python src/clean_world_bank.py`
 4. `python src/clean_fred.py`
-5. `python src/merge_global_oil_panel.py`
-6. `python src/validate_global_oil_panel.py`
-7. Add monthly EIA gasoline CSV files into `data/raw/eia/`
+5. `python src/clean_eia.py`
+6. `python src/merge_global_oil_panel.py`
+7. `python src/validate_global_oil_panel.py`
 8. `python src/merge_us_gasoline_timeseries.py`
+9. `python src/validate_us_gasoline_timeseries.py`
 
 Expected outputs:
 

@@ -1,0 +1,8 @@
+variable,non_missing_count,coverage_pct
+gasoline_consumption,424,100.0
+gasoline_price_nominal,424,100.0
+gasoline_price_real,423,99.8
+cpi_index,423,99.8
+disposable_income_real,424,100.0
+unemployment_rate,423,99.8
+industrial_production_index,424,100.0

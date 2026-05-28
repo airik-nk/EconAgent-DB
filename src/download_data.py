@@ -99,6 +99,20 @@ DOWNLOAD_SPECS = [
         "type": "file",
     },
     {
+        "category": "eia",
+        "name": "eia_us_regular_gasoline_price_monthly_history",
+        "url": "https://www.eia.gov/dnav/pet/hist/leafhandler.ashx?f=m&n=pet&s=emm_epmr_pte_nus_dpg",
+        "relative_path": "eia/us_regular_gasoline_price_monthly_history.html",
+        "type": "text",
+    },
+    {
+        "category": "eia",
+        "name": "eia_us_finished_motor_gasoline_product_supplied_monthly_history",
+        "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?f=M&n=PET&s=MGFUPUS2",
+        "relative_path": "eia/us_finished_motor_gasoline_product_supplied_monthly_history.html",
+        "type": "text",
+    },
+    {
         "category": "owid",
         "name": "owid_ev_sales",
         "url": "https://ourworldindata.org/grapher/electric-car-sales.csv?v=1&csvType=full&useColumnShortNames=false",
