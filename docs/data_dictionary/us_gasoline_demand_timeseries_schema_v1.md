@@ -10,6 +10,7 @@ Purpose:
 - dynamic demand intuition
 - macro control examples
 - simple elasticity regressions for class
+- textbook-style short-run / long-run gasoline demand extension
 
 ## Proposed columns
 
@@ -37,3 +38,5 @@ Purpose:
 - Monthly frequency is better than annual for short-run teaching.
 - Product supplied is a proxy for consumption, not direct pump sales.
 - Dynamic models should be framed as reduced-form teaching examples.
+- If the classroom goal is short-run versus long-run elasticity, use a partial-adjustment or ARDL-style specification with lagged consumption and seasonal controls.
+- Do not interpret the proxy series as direct retail demand without stating the measurement caveat.
