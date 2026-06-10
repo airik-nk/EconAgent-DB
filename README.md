@@ -133,6 +133,19 @@ These files support:
 - macro-control examples using income, unemployment, and industrial production
 - validation of coverage and reduced-form teaching use
 
+## Layer 3 status
+
+Current Layer 3 outputs available in this repository:
+
+- `data/final/ev_trade_extension.csv`
+- `docs/teaching_notes/teaching_package_design_v1.md`
+
+These files support:
+
+- EV adoption discussion
+- shipping / trade proxy discussion
+- a lightweight extension package for AI-agent-assisted analysis
+
 ## First-pass workflow
 
 Suggested script order:
@@ -146,12 +159,14 @@ Suggested script order:
 7. `python src/validate_global_oil_panel.py`
 8. `python src/merge_us_gasoline_timeseries.py`
 9. `python src/validate_us_gasoline_timeseries.py`
+10. `python src/merge_ev_trade_extension.py`
 
 Expected outputs:
 
 - `data/final/global_oil_demand_panel.csv`
 - `data/final/global_oil_demand_panel_teaching_v1.csv`
 - `data/final/us_gasoline_demand_timeseries.csv`
+- `data/final/ev_trade_extension.csv`
 
 ## Important modeling cautions
 
